@@ -8,7 +8,7 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/crates/l/vcs-modify-guard.svg?style=flat-square)](#license)
 [![crates.io](https://img.shields.io/crates/v/vcs-modify-guard.svg?logo=rust&style=flat-square)](https://crates.io/crates/vcs-modify-guard)
 [![docs.rs](https://img.shields.io/docsrs/vcs-modify-guard.svg?logo=docs.rs&style=flat-square)](https://docs.rs/vcs-modify-guard)
-[![Rust: ^1.96.0](https://img.shields.io/badge/rust-^1.96.0-93450a.svg?logo=rust&style=flat-square)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
+[![Rust: ^1.96.0](https://img.shields.io/badge/rust-%5E1.96.0-93450a.svg?logo=rust&style=flat-square)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
 [![GitHub Actions: CI](https://img.shields.io/github/actions/workflow/status/gifnksm/vcs-modify-guard/ci.yml.svg?label=CI&logo=github&style=flat-square)](https://github.com/gifnksm/vcs-modify-guard/actions/workflows/ci.yml)
 [![Codecov](https://img.shields.io/codecov/c/github/gifnksm/vcs-modify-guard.svg?label=codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/gifnksm/vcs-modify-guard)
 <!-- cargo-sync-rdme ]] -->

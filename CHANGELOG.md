@@ -10,6 +10,8 @@ and this project adheres to
 
 ## [Unreleased] - ReleaseDate
 
+## [0.5.0] - 2026-12-24
+
 ### Changed
 
 * **Breaking:** Updated `git2` from 0.21.0 to 0.22.0 for the `git-libgit2`
@@ -102,7 +104,8 @@ and this project adheres to
 * First release
 
 <!-- next-url -->
-[Unreleased]: https://github.com/gifnksm/vcs-modify-guard/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/gifnksm/vcs-modify-guard/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/gifnksm/vcs-modify-guard/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/gifnksm/vcs-modify-guard/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/gifnksm/vcs-modify-guard/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/gifnksm/vcs-modify-guard/compare/v0.1.1...v0.2.0

@@ -10,6 +10,24 @@ and this project adheres to
 
 ## [Unreleased] - ReleaseDate
 
+### Changed
+
+* **Breaking:** Updated `git2` from 0.21.0 to 0.22.0 for the `git-libgit2`
+  feature. The `source` fields of `Libgit2BackendError` variants now use
+  `git2::Error` from 0.22.0. If your code uses `git2` directly to handle these
+  errors, update it to 0.22.0 as well.
+* With `git-libgit2`, linking against a system `libgit2` now requires 2.0.x.
+  Repository and directory status checks can now refresh stale Git index entries
+  on a best-effort basis.
+
+### Security
+
+* Updating `git2` clears the audit finding for [RUSTSEC-2026-0706]. The
+  `libgit2` backend queries file status without calling
+  `DiffBinaryFile::data()`, so the advisory did not affect its runtime behavior.
+
+[RUSTSEC-2026-0706]: https://rustsec.org/advisories/RUSTSEC-2026-0706.html
+
 ## [0.4.0] - 2026-11-26
 
 ### Changed

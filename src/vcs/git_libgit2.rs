@@ -162,7 +162,11 @@ impl Libgit2Repository {
     ) -> Result<Option<RepositoryChanges>, ModifyGuardError> {
         let mut repo_opts = git2::StatusOptions::new();
         if let Some(wt_path) = wt_path {
-            repo_opts.pathspec(wt_path.as_path());
+            repo_opts
+                .pathspec(wt_path.as_path())
+                .context(QueryRepositoryChangesSnafu {
+                    worktree: &self.worktree,
+                })?;
             repo_opts.disable_pathspec_match(true);
         }
         repo_opts.include_untracked(true);
